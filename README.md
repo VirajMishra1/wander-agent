@@ -25,6 +25,8 @@ pip install wander-agent
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-virajmishra1-wander-agent-171b78aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-virajmishra1-wander-agent-171b78aa)
+
 ---
 
 > **Try these the second you install** — paste any of them to your AI:
